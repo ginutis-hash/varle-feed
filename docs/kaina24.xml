@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- citrina.eu -> kaina24.lt feed, generated 2026-12-05 07:44 UTC -->
+<!-- citrina.eu -> kaina24.lt feed, generated 2026-12-05 20:28 UTC -->
 <products>
 <product id="36">
 <title><![CDATA[Black Cohosh 540mg 60 kaps. (Swanson, JAV)]]></title>
@@ -121,7 +121,7 @@
 <product id="59">
 <title><![CDATA[Super Multivitaminų ir Mineralų be Geležies Kompleksas 130 tab. (Swanson, JAV)]]></title>
 <price>5.95</price>
-<stock>378</stock>
+<stock>377</stock>
 <ean_code>0087614018324</ean_code>
 <manufacturer_code>SW832</manufacturer_code>
 <manufacturer><![CDATA[Swanson Health Products Inc., JAV]]></manufacturer>
@@ -381,7 +381,7 @@
 <product id="124">
 <title><![CDATA[Bosvelia 100 kaps. (Swanson, JAV)]]></title>
 <price>7.60</price>
-<stock>8</stock>
+<stock>7</stock>
 <ean_code>0087614019888</ean_code>
 <manufacturer_code>SW988</manufacturer_code>
 <manufacturer><![CDATA[Swanson Health Products Inc., JAV]]></manufacturer>
@@ -706,7 +706,7 @@
 <product id="199">
 <title><![CDATA[5-HTP Geram Miegui 500mg 60 Veg. kaps. (Swanson, JAV)]]></title>
 <price>5.95</price>
-<stock>2145</stock>
+<stock>2141</stock>
 <ean_code>0087614211121</ean_code>
 <manufacturer_code>SWU1112</manufacturer_code>
 <manufacturer><![CDATA[Swanson Health Products Inc., JAV]]></manufacturer>
@@ -784,7 +784,7 @@
 <product id="215">
 <title><![CDATA[Magnis 250 Veg. kaps. (Swanson, JAV)]]></title>
 <price>10.48</price>
-<stock>424</stock>
+<stock>423</stock>
 <ean_code>0087614011967</ean_code>
 <manufacturer_code>SW196</manufacturer_code>
 <manufacturer><![CDATA[Swanson Health Products Inc., JAV]]></manufacturer>
@@ -966,7 +966,7 @@
 <product id="247">
 <title><![CDATA[Maitake, Reishi, Shiitake 60 kaps. (Swanson, JAV)]]></title>
 <price>9.95</price>
-<stock>438</stock>
+<stock>437</stock>
 <ean_code>0087614113869</ean_code>
 <manufacturer_code>SW1386</manufacturer_code>
 <manufacturer><![CDATA[Swanson Health Products Inc., JAV]]></manufacturer>
@@ -1018,7 +1018,7 @@
 <product id="257">
 <title><![CDATA[Selenas 100 mcg 200 kaps. (Swanson, JAV)]]></title>
 <price>8.14</price>
-<stock>307</stock>
+<stock>306</stock>
 <ean_code>0087614012353</ean_code>
 <manufacturer_code>SW235</manufacturer_code>
 <manufacturer><![CDATA[Swanson Health Products Inc., JAV]]></manufacturer>
@@ -1226,7 +1226,7 @@
 <product id="376">
 <title><![CDATA[Omega 3 1000 Mg Citrinų Skonio Žuvų Taukai 60 Kaps.]]></title>
 <price>4.95</price>
-<stock>622</stock>
+<stock>605</stock>
 <ean_code>0087614117836</ean_code>
 <manufacturer_code>SW1783</manufacturer_code>
 <manufacturer><![CDATA[Swanson Health Products Inc., JAV]]></manufacturer>
@@ -1382,7 +1382,7 @@
 <product id="495">
 <title><![CDATA[Varis (Bisglicinatas) 2 mg 300 Veg. Tablečių (Swanson JAV)]]></title>
 <price>22.95</price>
-<stock>284</stock>
+<stock>283</stock>
 <ean_code>0087614012230</ean_code>
 <manufacturer_code>SW223</manufacturer_code>
 <manufacturer><![CDATA[Swanson Health Products Inc., JAV]]></manufacturer>
@@ -1642,7 +1642,7 @@
 <product id="626">
 <title><![CDATA[Kofermentas Q10 Ubichinolis 50 mg 60 kaps. (Swanson, JAV)]]></title>
 <price>29.95</price>
-<stock>99</stock>
+<stock>97</stock>
 <ean_code>0087614023939</ean_code>
 <manufacturer_code>SWU393</manufacturer_code>
 <manufacturer><![CDATA[Swanson Health Products Inc., JAV]]></manufacturer>
