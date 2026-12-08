@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- citrina.eu -> kaina24.lt feed, generated 2026-12-08 01:58 UTC -->
+<!-- citrina.eu -> kaina24.lt feed, generated 2026-12-08 18:23 UTC -->
 <products>
 <product id="36">
 <title><![CDATA[Black Cohosh 540mg 60 kaps. (Swanson, JAV)]]></title>
@@ -121,7 +121,7 @@
 <product id="59">
 <title><![CDATA[Super Multivitaminų ir Mineralų be Geležies Kompleksas 130 tab. (Swanson, JAV)]]></title>
 <price>5.95</price>
-<stock>373</stock>
+<stock>372</stock>
 <ean_code>0087614018324</ean_code>
 <manufacturer_code>SW832</manufacturer_code>
 <manufacturer><![CDATA[Swanson Health Products Inc., JAV]]></manufacturer>
@@ -173,7 +173,7 @@
 <product id="74">
 <title><![CDATA[NAC N-acetyl Cysteine 150mg 100 kaps. (Swanson, JAV)]]></title>
 <price>11.94</price>
-<stock>461</stock>
+<stock>460</stock>
 <ean_code>0087614119120</ean_code>
 <manufacturer_code>SW1912</manufacturer_code>
 <manufacturer><![CDATA[Swanson Health Products Inc., JAV]]></manufacturer>
@@ -225,7 +225,7 @@
 <product id="79">
 <title><![CDATA[Enzimai 90 kaps. (Swanson, JAV)]]></title>
 <price>15.95</price>
-<stock>369</stock>
+<stock>368</stock>
 <ean_code>0087614025025</ean_code>
 <manufacturer_code>SWU502</manufacturer_code>
 <manufacturer><![CDATA[Swanson Health Products Inc., JAV]]></manufacturer>
@@ -355,7 +355,7 @@
 <product id="122">
 <title><![CDATA[Žaliosios Arbatos Ekstraktas 500mg 60 kaps. (Swanson, JAV)]]></title>
 <price>6.24</price>
-<stock>466</stock>
+<stock>465</stock>
 <ean_code>0087614140995</ean_code>
 <manufacturer_code>SWH099</manufacturer_code>
 <manufacturer><![CDATA[Swanson Health Products Inc., JAV]]></manufacturer>
@@ -381,7 +381,7 @@
 <product id="124">
 <title><![CDATA[Bosvelia 100 kaps. (Swanson, JAV)]]></title>
 <price>7.60</price>
-<stock>7</stock>
+<stock>0</stock>
 <ean_code>0087614019888</ean_code>
 <manufacturer_code>SW988</manufacturer_code>
 <manufacturer><![CDATA[Swanson Health Products Inc., JAV]]></manufacturer>
@@ -485,7 +485,7 @@
 <product id="142">
 <title><![CDATA[Ginkgo Biloba Standartizuota 60mg 120 kaps. (Swanson, JAV)]]></title>
 <price>9.95</price>
-<stock>357</stock>
+<stock>356</stock>
 <ean_code>0087614018928</ean_code>
 <manufacturer_code>SW892</manufacturer_code>
 <manufacturer><![CDATA[Swanson Health Products Inc., JAV]]></manufacturer>
@@ -563,7 +563,7 @@
 <product id="163">
 <title><![CDATA[Resveratrolis 250 mg 30 kaps. (Swanson, JAV)]]></title>
 <price>11.87</price>
-<stock>1709</stock>
+<stock>1707</stock>
 <ean_code>0087614025308</ean_code>
 <manufacturer_code>SWU530</manufacturer_code>
 <manufacturer><![CDATA[Swanson Health Products Inc., JAV]]></manufacturer>
@@ -706,7 +706,7 @@
 <product id="199">
 <title><![CDATA[5-HTP Geram Miegui 500mg 60 Veg. kaps. (Swanson, JAV)]]></title>
 <price>5.95</price>
-<stock>2133</stock>
+<stock>2130</stock>
 <ean_code>0087614211121</ean_code>
 <manufacturer_code>SWU1112</manufacturer_code>
 <manufacturer><![CDATA[Swanson Health Products Inc., JAV]]></manufacturer>
@@ -771,7 +771,7 @@
 <product id="214">
 <title><![CDATA[Natūralus Liuteinas 20mg & Zeaksantinas 2mg 60 kaps. (Swanson, JAV)]]></title>
 <price>14.87</price>
-<stock>491</stock>
+<stock>490</stock>
 <ean_code>0087614029863</ean_code>
 <manufacturer_code>SWU986</manufacturer_code>
 <manufacturer><![CDATA[Swanson Health Products Inc., JAV]]></manufacturer>
@@ -940,7 +940,7 @@
 <product id="243">
 <title><![CDATA[L-lizinas 500mg 100 Veg. kaps. (Swanson, JAV)]]></title>
 <price>9.48</price>
-<stock>479</stock>
+<stock>478</stock>
 <ean_code>0087614012681</ean_code>
 <manufacturer_code>SW268</manufacturer_code>
 <manufacturer><![CDATA[Swanson Health Products Inc., JAV]]></manufacturer>
@@ -979,7 +979,7 @@
 <product id="250">
 <title><![CDATA[Pau d'Arco 500 MG 100 KAPS. (SWANSON, JAV)]]></title>
 <price>12.85</price>
-<stock>415</stock>
+<stock>411</stock>
 <ean_code>0087614014241</ean_code>
 <manufacturer_code>SW424</manufacturer_code>
 <manufacturer><![CDATA[Swanson Health Products Inc., JAV]]></manufacturer>
@@ -1109,7 +1109,7 @@
 <product id="292">
 <title><![CDATA[Beta Karotenas (Vitaminas A) 100 kaps. (Swanson, JAV)]]></title>
 <price>7.95</price>
-<stock>494</stock>
+<stock>493</stock>
 <ean_code>0087614010090</ean_code>
 <manufacturer_code>SW009</manufacturer_code>
 <manufacturer><![CDATA[Swanson Health Products Inc., JAV]]></manufacturer>
@@ -1226,7 +1226,7 @@
 <product id="376">
 <title><![CDATA[Omega 3 1000 Mg Citrinų Skonio Žuvų Taukai 60 Kaps.]]></title>
 <price>8.95</price>
-<stock>597</stock>
+<stock>596</stock>
 <ean_code>0087614117836</ean_code>
 <manufacturer_code>SW1783</manufacturer_code>
 <manufacturer><![CDATA[Swanson Health Products Inc., JAV]]></manufacturer>
@@ -1330,7 +1330,7 @@
 <product id="489">
 <title><![CDATA[Kofermentas Q10 100 mg 100 kaps. (Swanson, JAV)]]></title>
 <price>19.95</price>
-<stock>758</stock>
+<stock>756</stock>
 <ean_code>0087614025612</ean_code>
 <manufacturer_code>SWU561</manufacturer_code>
 <manufacturer><![CDATA[Swanson Health Products Inc., JAV]]></manufacturer>
@@ -1642,7 +1642,7 @@
 <product id="626">
 <title><![CDATA[Kofermentas Q10 Ubichinolis 50 mg 60 kaps. (Swanson, JAV)]]></title>
 <price>29.95</price>
-<stock>97</stock>
+<stock>94</stock>
 <ean_code>0087614023939</ean_code>
 <manufacturer_code>SWU393</manufacturer_code>
 <manufacturer><![CDATA[Swanson Health Products Inc., JAV]]></manufacturer>
@@ -1655,7 +1655,7 @@
 <product id="627">
 <title><![CDATA[Moliūgų sėklų aliejus 1000 mg 100 kaps. (Swanson, JAV)]]></title>
 <price>14.95</price>
-<stock>173</stock>
+<stock>170</stock>
 <ean_code>0087614013640</ean_code>
 <manufacturer_code>SW364</manufacturer_code>
 <manufacturer><![CDATA[Swanson Health Products Inc., JAV]]></manufacturer>
@@ -1707,7 +1707,7 @@
 <product id="632">
 <title><![CDATA[Rhodiola (Auksinė šaknis) 400 mg 100 veg. kaps. (Swanson, JAV)]]></title>
 <price>17.95</price>
-<stock>100</stock>
+<stock>98</stock>
 <ean_code>0087614110042</ean_code>
 <manufacturer_code>SW1004</manufacturer_code>
 <manufacturer><![CDATA[Swanson Health Products Inc., JAV]]></manufacturer>

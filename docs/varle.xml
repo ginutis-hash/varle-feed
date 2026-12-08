@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- citrina.eu -> varle.lt feed, generated 2026-12-08 01:58 UTC -->
+<!-- citrina.eu -> varle.lt feed, generated 2026-12-08 18:23 UTC -->
 <root>
   <categories>
     <category>
@@ -424,7 +424,7 @@
       <images>
         <image><![CDATA[https://www.citrina.eu/images/uploader/su/super-multivitaminu-ir-mineralu-be-gelezies-kompleksas-130-tab-swanson-jav-1.jpg]]></image>
       </images>
-      <quantity>373</quantity>
+      <quantity>372</quantity>
       <barcode_format>EAN</barcode_format>
       <barcode>0087614018324</barcode>
       <model><![CDATA[SW832]]></model>
@@ -569,7 +569,7 @@
       <images>
         <image><![CDATA[https://www.citrina.eu/images/uploader/na/nac-n-acetyl-cysteine-150mg-100-kaps-swanson-jav-2-1.jpg]]></image>
       </images>
-      <quantity>461</quantity>
+      <quantity>460</quantity>
       <barcode_format>EAN</barcode_format>
       <barcode>0087614119120</barcode>
       <model><![CDATA[SW1912]]></model>
@@ -713,7 +713,7 @@
       <images>
         <image><![CDATA[https://www.citrina.eu/images/uploader/en/enzimai-90-kaps-swanson-jav-1.jpg]]></image>
       </images>
-      <quantity>369</quantity>
+      <quantity>368</quantity>
       <barcode_format>EAN</barcode_format>
       <barcode>0087614025025</barcode>
       <model><![CDATA[SWU502]]></model>
@@ -1079,7 +1079,7 @@
       <images>
         <image><![CDATA[https://www.citrina.eu/images/uploader/za/zaliosios-arbatos-ekstraktas-500mg-60-kaps-swanson-jav-1.jpg]]></image>
       </images>
-      <quantity>466</quantity>
+      <quantity>465</quantity>
       <barcode_format>EAN</barcode_format>
       <barcode>0087614140995</barcode>
       <model><![CDATA[SWH099]]></model>
@@ -1130,46 +1130,13 @@
         <category>1776</category>
       </categories>
       <title><![CDATA[Bosvelia 100 kaps. (Swanson, JAV)]]></title>
-      <description><![CDATA[<p><strong>BOSVELIA N100</strong><br />
-	Maisto papildas<br />
-	100 kapsulių<br />
-	&nbsp;&nbsp;</p>
-<p>Swanson Bosvelia pagaminta JAV, laikantis aukščiausių kokybės standartų. Ilgametė Swanson gamybos patirtis leidžia užtikrinti, kad visi produktai yra kokybiški, efektyvūs ir veiksmingi.<br />
-	Bosvelia yra natūralus produktas, pagamintas iš augalo Boswellia serrata sakų. Apie Bosvelia augalų savybes Ajurvedos medicinoje žinoma tūkstantmečius, senovės indai tikėję, kad Bosvelia nepamainoma gerai sąnarių būklei.<br />
-	Swanson Bosvelia yra Lietuvoje registruotas Notifikuotų maisto papildų sąraše - MP-4328/15</p>
-<table border="1" cellpadding="1" cellspacing="1" style="width: 500px;">
-	<tbody>
-		<tr>
-			<td>
-				&nbsp;</td>
-			<td>
-				4 kapsulėse&nbsp;&nbsp;</td>
-			<td>
-				6 kapsulėse&nbsp; &nbsp;</td>
-		</tr>
-		<tr>
-			<td>
-				Pluoštinės bosvelijos sakų milteliai&nbsp;</td>
-			<td>
-				1600 mg&nbsp;&nbsp;</td>
-			<td>
-				2400 mg&nbsp;</td>
-		</tr>
-	</tbody>
-</table>
-<p><strong>Sudedamosios dalys</strong>: pluoštinės bosvelijos (lot. Boswellia serrata) sakų milteliai, želatina, tirštiklis mikrokristalinė celiuliozė, emulsiklis riebalų rūgščių magnio druskos, lipnumą reguliuojanti medžiaga silicio dioksidas.</p>
-<p><strong>Vartojimas</strong>: suaugusiems po 2 kapsules 2-3 kartus per dieną užsigeriant vandeniu.<br />
-	<strong>Įspėjimas</strong>: jei esate nėščia, žindote kūdikį, sergate arba vartojate vaistus &ndash; dėl maisto papildo vartojimo pasitarkite su gydytoju arba vaistininku. Maisto papildas neturi būti vartojamas kaip maisto pakaitalas. Neviršyti nustatytos rekomenduojamos dozės. Laikyti nuo 0&deg;C iki 25&deg;C, sausoje, vaikams nepasiekiamoje vietoje. Svarbu įvairi ir subalansuota mityba bei sveikas gyvenimo būdas. Partija: žr. ant pakuotės.<br />
-	<strong>Gamintojas</strong>: Swanson Health Products Inc., JAV.<br />
-	<strong>Išskirtinis platintojas Lietuvoje</strong>: UAB &bdquo;Grigiškių vaistinė&ldquo;, P. Lukšio g. 3, Vilnius, Lietuva, Tel. 866 252550, www.citrina.eu<br />
-	&nbsp;&nbsp;</p>]]></description>
+      <description><![CDATA[<p>BOSVELIA 100 KAPS. (SWANSON, JAV)</p>]]></description>
       <price>7.60</price>
-      <price_old>10.95</price_old>
       <delivery_text>1-3 d. d.</delivery_text>
       <images>
         <image><![CDATA[https://www.citrina.eu/images/uploader/bo/bosvelia-100-kaps-swanson-jav-1.jpg]]></image>
       </images>
-      <quantity>7</quantity>
+      <quantity>0</quantity>
       <barcode_format>EAN</barcode_format>
       <barcode>0087614019888</barcode>
       <model><![CDATA[SW988]]></model>
@@ -1474,7 +1441,7 @@
       <images>
         <image><![CDATA[https://www.citrina.eu/images/uploader/gi/ginkgo-biloba-standartizuota-60mg-120-kaps-swanson-jav-1.jpg]]></image>
       </images>
-      <quantity>357</quantity>
+      <quantity>356</quantity>
       <barcode_format>EAN</barcode_format>
       <barcode>0087614018928</barcode>
       <model><![CDATA[SW892]]></model>
@@ -1695,7 +1662,7 @@
       <images>
         <image><![CDATA[https://www.citrina.eu/images/uploader/re/resveratrolis-250-mg-30-kaps-swanson-jav-1.jpg]]></image>
       </images>
-      <quantity>1709</quantity>
+      <quantity>1707</quantity>
       <barcode_format>EAN</barcode_format>
       <barcode>0087614025308</barcode>
       <model><![CDATA[SWU530]]></model>
@@ -2092,7 +2059,7 @@
       <images>
         <image><![CDATA[https://www.citrina.eu/images/uploader/5_/5-htp-geram-miegui-500mg-60-veg-kaps-swanson-jav-1.jpg]]></image>
       </images>
-      <quantity>2133</quantity>
+      <quantity>2130</quantity>
       <barcode_format>EAN</barcode_format>
       <barcode>0087614211121</barcode>
       <model><![CDATA[SWU1112]]></model>
@@ -2273,7 +2240,7 @@
       <images>
         <image><![CDATA[https://www.citrina.eu/images/uploader/na/naturalus-liuteinas-20mg-zeaksantinas-2mg-60-kaps-swanson-jav-1.jpg]]></image>
       </images>
-      <quantity>491</quantity>
+      <quantity>490</quantity>
       <barcode_format>EAN</barcode_format>
       <barcode>0087614029863</barcode>
       <model><![CDATA[SWU986]]></model>
@@ -2432,23 +2399,27 @@
         <category>1776</category>
       </categories>
       <title><![CDATA[Black Walnut (Juodasis Riešutmedis) 500mg 60 kaps. (Swanson, JAV)]]></title>
-      <description><![CDATA[<p>BLACK WALNUT N60<br />
+      <description><![CDATA[<p><strong>RHODIOLA (AUKSINĖ ŠAKNIS) EKSTRAKTAS 60 KAPS.</strong><br />
 	Maisto papildas<br />
-	60 kapsulių<br />
+	60 kapsulių</p>
+<p><br />
+	Swanson maisto papildas Rhodiola Rosea pagaminta JAV, laikantis aukščiausių kokybės standartų. Ilgametė Swanson gamybos patirtis leidžia užtikrinti, kad visi produktai yra kokybiški, efektyvūs ir veiksmingi.</p>
+<p>Swanson Rhodiola, dar vadinama Rausvąja rodiole ar auksine šaknimi, pasižymi daugybe vertingų savybių. Manoma, kad ji yra naudinga nervų sistemai stresinėse situacijose, protiniam ir fiziniam darbingumui, ištvermei. Be to, augalas pasižymi antioksidacinėmis savybėmis, kas gali padeda apsaugoti ląsteles nuo oksidacinės pažaidos.<br />
 	<br />
-	Swanson Black Walnut pagamintas JAV, laikantis aukščiausių kokybės standartų. Ilgametė Swanson gamybos patirtis leidžia užtikrinti, kad visi produktai yra kokybiški, efektyvūs ir veiksmingi.<br />
-	Black Walnut yra natūralus produktas, pagamintas iš Juodojo riešutmedžio. Vietiniai Šiaurės Amerikos gyventojai jau daug šimtmečių naudoja Black Walnut, manydami, kad jis padeda kaip priemonė nuo parazitų. Taip pat Black Walnut sudėtyje yra gausu antioksidantų, polinesočiųjų riebalų rūgštčių, fenolio junginių, B grupės vitaminų, vitamino C, mangano, vario, magnio, fosforo, cinko ir seleno.<br />
-	Net Black Walnut kapsulių Jums užteks 2 mėn. kursui.<br />
-	Swanson Black Walnut yra Lietuvoje registruotas Notifikuotų maisto papildų sąraše - MP-3226/14</p>
-<p><strong>1 kapsulėje yra: 500 mg Juodojo riešutmedžio lukštų miltelių<br />
-	</strong></p>
-<p><strong>Sudedamosios dalys: </strong>Juodojo riešutmedžio lukštų milteliai (riešutų produktai), želatina, tirštiklis mikrokristalinė celiuliozė, emulsiklis riebalų rūgščių magnio druskos.<br />
-	<strong>Vartojimas</strong>: suaugusiems po 1 kapsulę 1 kartą per dieną valgio metu užsigeriant vandeniu. Įspėjimas: jei esate nėščia, žindote kūdikį, sergate arba vartojate vaistus &ndash; dėl maisto papildo vartojimo pasitarkite su gydytoju arba vaistininku. Maisto papildas neturi būti vartojamas kaip maisto pakaitalas. Neviršyti nustatytos rekomenduojamos dozės. Laikyti nuo 0&deg;C iki 25&deg;C, sausoje, vaikams nepasiekiamoje vietoje. Svarbu įvairi ir subalansuota mityba bei sveikas gyvenimo būdas. Partija: žr. ant pakuotės.<br />
-	<strong>Gamintojas</strong>: Swanson Health Products Inc., JAV.<br />
-	<strong>Išskirtinis platintojas Lietuvoje</strong>: UAB &bdquo;Grigiškių vaistinė&ldquo;, P. Lukšio g. 3, Vilnius, Lietuva, Tel. 866 252550, www.citrina.eu</p>
+	Swanson Rhodiala Lietuvoje registruotas Notifikuotų maisto papildų sąraše <strong>MP-1953/24&nbsp;</strong></p>
+<p>Swanson Rhodiala pagamintas be pridėtinių cukrų, be glitimo, be laktozės, be sojos, be GMO, be dažiklių, termiškai neapdorotas, be pesticidų ir yra natūralus.</p>
+<p><strong>2 kapsulėse:</strong><br />
+	500 Mg Rausvųjų rodiolių ekstraktas ((kuriame yra 15 mg rosavinų ir 5 mg salidrozidų)<br />
+	200 Mg Rausvųjų rodiolių šaknis</p>
+<p><strong>Sudedamosios dalys:</strong> Rausvųjų rodiolių (Rhodiola rosacea) ekstraktas, rausvųjų rodiolių šaknų milteliai, tirštiklis augalinė mikrokristalinė celiuliozė, želatina, maltodekstrinas, emulsiklis riebalų rūgščių magnio druskos.<br />
+	<strong>Vartojimas</strong>: suaugusiems po 1 kapsulę 2 kartus per dieną (prieš pusryčius ir pietus) užsigeriant vandeniu.<br />
+	<strong>Įspėjimas</strong>: jei esate nėščia, žindote kūdikį, sergate arba vartojate vaistus &ndash; dėl maisto papildo vartojimo pasitarkite su gydytoju arba vaistininku. Maisto papildas neturi būti vartojamas kaip maisto pakaitalas. Neviršyti nustatytos rekomenduojamos dozės. Laikyti nuo 0&deg;C iki 25&deg;C, sausoje, vaikams nepasiekiamoje vietoje. Svarbu įvairi ir subalansuota mityba bei sveikas gyvenimo būdas. Partija: žr. ant pakuotės.<br />
+	<strong>Gamintojas</strong>: Swanson Health Products Inc., JAV. Įvežta: iš ES<br />
+	<strong>Išskirtinis platintojas Lietuvoje</strong>: UAB &bdquo;Grigiškių vaistinė&ldquo;, Lukšio g. 3, Vilnius, Lietuva, Tel. 866 252550, www.citrina.eu<br />
+	&nbsp;&nbsp;</p>
 <p>&nbsp;&nbsp;</p>]]></description>
       <price>8.37</price>
-      <price_old>11.95</price_old>
+      <price_old>19.95</price_old>
       <delivery_text>1-3 d. d.</delivery_text>
       <images>
         <image><![CDATA[https://www.citrina.eu/images/uploader/bl/black-walnut-juodasis-riesutmedis-500mg-60-kaps-swanson-jav-1.jpg]]></image>
@@ -2753,7 +2724,7 @@
       <images>
         <image><![CDATA[https://www.citrina.eu/images/uploader/l_/l-lizinas-500mg-100-kaps-swanson-jav-1.jpg]]></image>
       </images>
-      <quantity>479</quantity>
+      <quantity>478</quantity>
       <barcode_format>EAN</barcode_format>
       <barcode>0087614012681</barcode>
       <model><![CDATA[SW268]]></model>
@@ -2767,24 +2738,30 @@
         <category>1776</category>
       </categories>
       <title><![CDATA[L-tirozinas 500mg 100 kaps. (Swanson, JAV)]]></title>
-      <description><![CDATA[<p><strong>L-TIROZINAS N100</strong></p>
+      <description><![CDATA[<h2>
+	BETAINAS TMG (NATŪRALUS) 500 MG 90 KAPS.&nbsp;&nbsp;</h2>
 <p>Maisto papildas<br />
-	100 kapsulių</p>
-<p>Swanson maisto papildas L-Tirozinas pagamintas JAV, laikantis aukščiausių kokybės standartų. Ilgametė Swanson gamybos patirtis leidžia užtikrinti, kad visi produktai yra kokybiški, efektyvūs ir veiksmingi.</p>
-<p>L-Tirozinas aptinkamas visuose žmogaus kūno audiniuose ir daugumoje skysčių. Jis padeda organizmui gaminti neurotransmiterius, kurie padeda bendrauti nervinėms ląstelėms.</p>
-<p>Swanson L-Tirozinas pagamintas be pridėtinių cukrų, be glitimo, be laktozės, be sojos, be GMO, be konservantų, be dažiklių, termiškai neapdorotas ir be pesticidų.</p>
-<p>Net 100 L-Tirozinas kapsulių Jums užteks daugiau nei 3 mėn. kursui.</p>
-<p>Swanson L-Tirozinas Lietuvoje registruotas Notifikuotų maisto papildų sąraše - MP-3082/14</p>
-<p><strong>1 kapsulėje: 500mg L-Tirozinas<br />
+	90 kapsulių<br />
+	Tinka Vegetarams<br />
+	&nbsp;</p>
+<p>Swanson maisto papildas Betainas pagamintas JAV iš Natūralaus bevandenio Betaino, kuri yra gryniausia Betaino forma, laikantis aukščiausių kokybės standartų. Ilgametė Swanson gamybos patirtis leidžia užtikrinti, kad visi produktai yra kokybiški, efektyvūs ir veiksmingi.</p>
+<p>Swanson Betainas pagamintas iš natūralaus Betaino. Daugiausia Betaino yra randama špinatuose ir burokėliuose. Swanson Betainas yra bevandenė Betaino forma. Skirtingai nei Betaino hidrochloridas, bevandenė Betaino forma yra 99 proc. grynas Betainas ir tik 1 proc. vandens.<br />
+	<br />
+	Žinoma, kad virškinimo procesui yra svarbu virškinimo sulčių kiekis, nes jis skatina maisto medžiagų skaidymąsi ir naudojimą. Raumenų augimui yra būtina stimuliuoti fermentacijos procesus skrandyje bei palaikyti baltimų skilimą.</p>
+<p>Swanson Betainas pagamintas be pridėtinių cukrų, be glitimo, be laktozės, be sojos, be GMO, be dažiklių, termiškai neapdorotas, be pesticidų ir yra natūralus.</p>
+<p>Swanson Betainas Lietuvoje registruotas Notifikuotų maisto papildų sąraše - <strong>MP-1625/24&nbsp;</strong></p>
+<p><strong>Net 90 Betaino kapsulių Jums užteks 1,5 mėn. kursui.<br />
 	</strong></p>
-<p><strong>Sudedamosios dalys:</strong> L-Tirozinas (L-Tyrosine), želatina, tirštiklis mikrokristalinė celiuliozė, emulsiklis riebalų rūgščių magnio druskos, lipnumą reguliuojanti medžiaga silicio dioksidas.<br />
-	<strong>Vartojimas</strong>: suaugusiems po 1 kapsulę 1 kartą per dieną valgio metu užsigeriant vandeniu.<br />
+<p><strong>2 kapsulėse: 1000 Mg Betaino<br />
+	</strong></p>
+<p><strong>Sudedamosios dalys</strong>: Trimetilglicinas (bevandenis betainas), augalinė želatina, tirštiklis augalinė mikrokristalinė celiuliozė, emulsiklis riebalų rūgščių magnio druskos, lipnumą reguliuojanti medžiaga silicio dioksidas.&nbsp;<br />
+	<strong>Vartojimas</strong>: suaugusiems po 2 kapsules per dieną su pusryčiais užsigeriant vandeniu.<br />
 	<strong>Įspėjimas</strong>: jei esate nėščia, žindote kūdikį, sergate arba vartojate vaistus &ndash; dėl maisto papildo vartojimo pasitarkite su gydytoju arba vaistininku. Maisto papildas neturi būti vartojamas kaip maisto pakaitalas. Neviršyti nustatytos rekomenduojamos dozės. Laikyti nuo 0&deg;C iki 25&deg;C, sausoje, vaikams nepasiekiamoje vietoje. Svarbu įvairi ir subalansuota mityba bei sveikas gyvenimo būdas. Partija: žr. ant pakuotės.<br />
 	<strong>Gamintojas</strong>: Swanson Health Products Inc., JAV.<br />
-	<strong>Išskirtinis platintojas Lietuvoje:</strong> UAB &bdquo;Grigiškių vaistinė&ldquo;, P. Lukšio g. 3, Vilnius, Lietuva, Tel. 866 252550, www.citrina.eu<br />
+	<strong>Išskirtinis platintojas Lietuvoje</strong>: UAB &bdquo;Grigiškių vaistinė&ldquo;, Lukšio g. 3, Vilnius, Lietuva, Tel. 866 252550, www.citrina.eu<br />
 	&nbsp;&nbsp;</p>]]></description>
       <price>9.84</price>
-      <price_old>11.95</price_old>
+      <price_old>13.95</price_old>
       <delivery_text>1-3 d. d.</delivery_text>
       <images>
         <image><![CDATA[https://www.citrina.eu/images/uploader/l_/l-tirozinas-500mg-100-kaps-swanson-jav-1.jpg]]></image>
@@ -2862,7 +2839,7 @@
       <images>
         <image><![CDATA[https://www.citrina.eu/images/uploader/pa/pau-darco-500-mg-100-kaps-swanson-jav-1.jpg]]></image>
       </images>
-      <quantity>415</quantity>
+      <quantity>411</quantity>
       <barcode_format>EAN</barcode_format>
       <barcode>0087614014241</barcode>
       <model><![CDATA[SW424]]></model>
@@ -2951,26 +2928,28 @@
         <category>1735</category>
       </categories>
       <title><![CDATA[Selenas 100 mcg 200 kaps. (Swanson, JAV)]]></title>
-      <description><![CDATA[<p><strong>SELENAS 100MCG N200</strong><br />
+      <description><![CDATA[<p><strong>D-MANOZĖ 700 MG 60 KAPS.</strong><br />
 	Maisto papildas<br />
-	200 kapsulių<br />
-	Patentuota SeLECT&reg; formulė</p>
-<p>Swanson maisto papildas Selenas N200 pagamintas JAV, laikantis aukščiausių kokybės standartų. Ilgametė Swanson gamybos patirtis leidžia užtikrinti, kad visi produktai yra kokybiški, efektyvūs ir veiksmingi.</p>
-<p>Swanson Selenas N200 yra organinė ir biologiškai aktyvi patentuota SeLECT&reg; formulė. Seleno kiekis Lietuvos dirvoje yra labai mažas, todėl reikalinga gerai subalansuota mityba, tam kad gauti būtiną seleno kiekį. Selenas svarbus normaliai imuninės sistemos veiklai ir normaliai skydliaukės veiklai. Selenas padeda apsaugoti ląsteles nuo oksidacinės pažaidos. Taip pat Selenas svarbus normaliai plaukų ir nagų būklei palaikyti, beu spermatogenezei.</p>
-<p>Swanson Selenas N200 pagamintas be pridėtinių cukrų, be glitimo, be laktozės, be sojos, be GMO, be konservantų, be dažiklių, be pesticidų ir yra 100 proc. natūralus.</p>
-<p><strong>Net 200 Seleno kapsulių Jums užteks 3-6 mėn. kursui.<br />
+	60 veganiškų kapsulių<br />
+	Patentuota UT-PRO&trade; technologija</p>
+<p>Swanson maisto papildas D-Manozė pagamintas JAV pagal patentuotą UT-PRO&trade; technologiją, laikantis aukščiausių kokybės standartų. Ilgametė Swanson gamybos patirtis leidžia užtikrinti, kad visi produktai yra kokybiški, efektyvūs ir veiksmingi.</p>
+<p>D-Manozė yra angliavandenis, kuris galima rasti įvairiose vaisiuose ir daržovėse. Manozės taip pat galima gauti iš kukurūzų, kopūstų, spanguolių ir serbentų, tačiau tinkamą kiekį lengviau gauti vartojant papildus. D-Manoze maitinasi sveika šlapimo takų flora, taip palaikydama jos pusiausvyrą.</p>
+<p>Swanson D-Manozė pagamintas be pridėtinių cukrų, be glitimo, be laktozės, be sojos, be GMO, be dažiklių, termiškai neapdorotas, be pesticidų ir yra natūralus.<br />
+	<br />
+	Swanson D-Manozė Lietuvoje registruota Notifikuotų maisto papildų sąraše <strong>MP-2331/26. Tinka vegetarams ir veganams.</strong></p>
+<p><strong>Net 60 D-Manozės kapsulių po 700 Mg Jums užteks 1 mėn. kursui.<br />
 	</strong></p>
-<p>Swanson Selenas N200 Lietuvoje registruotas Notifikuotų maisto papildų sąraše MP-853/14</p>
-<p><strong>1 kapsulėje: Selenas (L-selenometioninas) 100&micro;g*</strong><br />
-	*referencinė maistinė vertė 182 proc.</p>
-<p><strong>Sudedamosios dalys</strong>: ryžių miltai, želatina, L-selenometioninas.<br />
-	<strong>Vartojimas</strong>: po 1 kapsule 1 arba 2 kartus per dieną užsigeriant vandeniu.<br />
+<p><strong>2 kapsulėse: 1400 Mg D-mannose<br />
+	</strong></p>
+<p><strong>Sudedamosios dalys</strong>: D-manozės milteliai (iš kukurūzų krakmolo), hidroksipropilmetilceliuliozė (veganiška kapsulė), emulsiklis riebalų rūgščių magnio druskos, lipnumą reguliuojanti medžiaga silicio dioksidas.<br />
+	<strong>Vartojimas</strong>: suaugusiems po 1 kapsulę 2 kartus per dieną užsigeriant vandeniu.<br />
 	<strong>Įspėjimas</strong>: jei esate nėščia, žindote kūdikį, sergate arba vartojate vaistus &ndash; dėl maisto papildo vartojimo pasitarkite su gydytoju arba vaistininku. Maisto papildas neturi būti vartojamas kaip maisto pakaitalas. Neviršyti nustatytos rekomenduojamos dozės. Laikyti nuo 0&deg;C iki 25&deg;C, sausoje, vaikams nepasiekiamoje vietoje. Svarbu įvairi ir subalansuota mityba bei sveikas gyvenimo būdas. Partija: žr. ant pakuotės.<br />
 	<strong>Gamintojas</strong>: Swanson Health Products Inc., JAV.<br />
-	<strong>Išskirtinis platintojas Lietuvoje</strong>: UAB &bdquo;Grigiškių vaistinė&ldquo;, P. Lukšio g. 3, Vilnius, Lietuva, Tel. 866 25 25 50, www.citrina.eu<br />
-	&nbsp;&nbsp;</p>]]></description>
+	<strong>Išskirtinis platintojas Lietuvoje</strong>: UAB &bdquo;Grigiškių vaistinė&ldquo;, Lukšio g. 3, Vilnius, Lietuva, Tel. 866 252550, www.citrina.eu<br />
+	&nbsp;&nbsp;</p>
+<p>&nbsp;&nbsp;</p>]]></description>
       <price>8.14</price>
-      <price_old>12.95</price_old>
+      <price_old>19.95</price_old>
       <delivery_text>1-3 d. d.</delivery_text>
       <images>
         <image><![CDATA[https://www.citrina.eu/images/uploader/se/selenas-100-mcg-200-kaps-swanson-jav-1.jpg]]></image>
@@ -3275,7 +3254,7 @@
       <images>
         <image><![CDATA[https://www.citrina.eu/images/uploader/be/beta-karotenas-vitaminas-a-100-kaps-swanson-jav-1.jpg]]></image>
       </images>
-      <quantity>494</quantity>
+      <quantity>493</quantity>
       <barcode_format>EAN</barcode_format>
       <barcode>0087614010090</barcode>
       <model><![CDATA[SW009]]></model>
@@ -3633,7 +3612,7 @@
       <images>
         <image><![CDATA[https://www.citrina.eu/images/uploader/om/omega-3-1000-mg-citrinu-skonio-zuvu-taukai-60-kaps-1.jpg]]></image>
       </images>
-      <quantity>597</quantity>
+      <quantity>596</quantity>
       <barcode_format>EAN</barcode_format>
       <barcode>0087614117836</barcode>
       <model><![CDATA[SW1783]]></model>
@@ -3936,30 +3915,36 @@
         <category>1735</category>
       </categories>
       <title><![CDATA[Geležies Bisglicinatas 180 kaps. (Swanson JAV)]]></title>
-      <description><![CDATA[<p><strong>Swanson Geležis (Bisglicinatas) 18 Mg 180 Kaps.</strong><br />
-	Maisto papildas<br />
-	180 kapsulių<br />
-	Patentuota Albion&reg; formulė</p>
-<p>Patentuotas Swanson maisto papildas Albion Geležis (Bisglicinatas) pagamintas JAV, laikantis aukščiausių kokybės standartų. Ilgametė Swanson gamybos patirtis leidžia užtikrinti, kad visi produktai yra kokybiški, efektyvūs ir veiksmingi.</p>
-<p>Geležis yra vienas gausiausių elementų Visatoje ir žmogaus organizme, jis būtinas visoms organizmo ląstelėms ir daugelio fermentų veiklai. Swanson Geležies Bisglicinatas pasisavinamas chelatavimo proceso metu, kas pagerina Geležies biologinį prieinamumą organizmui. Chelatavimas - tai mineralų cheminis ryšys su aminorūgštimis, vykstantis virškinimo proceso metu, kas palengvina mineralų pernešimą per žarnyno sienelę, kad jie galėtų būti įsisavinti visame organizme. Manoma, kad organiniai mineraliniai aminorūgščių chelatai sukelia mažiau skrandžio veiklos sutrikimų.</p>
-<p>Swanson Geležis padeda palaikyti:<br />
-	normalų raudonųjų kraujo kūnelių ir hemoglobino susidarymą;<br />
-	normalų deguonies pernešimą organizme;<br />
-	normalią imuninės sistemos veiklą;<br />
-	Taip pat padeda mažinti pavargimo jausmą ir nuovargį, atlieka tam tikrą funkciją ląstelių dalijimosi procese ir yra svarbi normaliai pažinimo funkcijai.</p>
-<p>Geležį rekomenduojama vartoti, kai su įprastu maistu gaunama nepakankamai geležies ir reikia papildyti jos atsargas organizme, ypatingai esant mažakraujystei (anemija).</p>
-<p>Swanson Geležis pagaminta be pridėtinių cukrų, be glitimo, be laktozės, be sojos, be GMO, be konservantų, be dažiklių, termiškai neapdorotas, be pesticidų ir yra 100 proc. natūrali.</p>
-<p>Net 180 Swanson Geležies kapsulių Jums užteks net 6 mėn. kursui.</p>
-<p>Swanson Geležis Lietuvoje registruotas Notifikuotų maisto papildų sąraše - MP-787/23</p>
-<p><strong>1 kapsulėje: </strong>18 mg Geležies (iš geležies Bisglicinato)</p>
-<p><strong>Sudedamosios dalys</strong>: Ryžių miltai, želatina, geležies bisglicinatas, citrinų rūgštis.<br />
-	<strong>Vartojimas</strong>: suaugusiems po 1 kapsulę 1 kartą per dieną.<br />
+      <description><![CDATA[<h3>
+	SWANSON CINKAS (BISGLICINATAS) 15 MG 60 KAPS.<br />
+	<span style="font-size: 12px;">Maisto papildas<br />
+	</span><span style="font-size: 12px;">60 kapsulių&nbsp;</span></h3>
+<p>Swanson maisto papildas Cinkas pagamintas JAV, laikantis aukščiausių kokybės standartų. Ilgametė Swanson gamybos patirtis leidžia užtikrinti, kad visi produktai yra kokybiški, efektyvūs ir veiksmingi.<br />
+	Cinkas svarbus:<br />
+	- normaliai imuninės sistemos veiklai; normaliai rūgščių ir šarmų apykaitai;<br />
+	- normaliai angliavandenių apykaitai; normaliai pažinimo funkcijai;<br />
+	- normaliai DNR sintezei;<br />
+	- normaliam vaisingumui ir reprodukcijai;<br />
+	- normaliai pagrindinių maistinių medžiagų apykaitai;<br />
+	- normaliai riebalų rūgščių apykaitai; normaliai vitamino A apykaitai;<br />
+	- normaliai baltymų sintezei; normaliai kaulų būklei palaikyti;<br />
+	- normaliai plaukų būklei palaikyti; normaliai nagų būklei palaikyti;<br />
+	- normaliai odos būklei palaikyti;<br />
+	- palaikyti normalią testosterono koncentraciją kraujyje;<br />
+	padeda išsaugoti normalų regėjimą ir atliekant tam tikrą funkciją ląstelių dalijimosi procese.<br />
+	Net 60 Cinko kapsulių Jums užteks 2 mėnesiams.<br />
+	Swanson Cinkas pagamintas be pridėtinių cukrų, be glitimo, be laktozės, be sojos, be GMO, be konservantų, be dažiklių, termiškai neapdorotas, be pesticidų ir yra 100 proc. natūralus.<br />
+	Swanson Cinkas yra Lietuvoje registruotas Notifikuotų maisto papildų sąraše - MP-1626/26</p>
+<p><strong>1 kapsulėje:</strong> 15 mg Cinko*<br />
+	Referencinė maistinė vertė - 150 proc.</p>
+<p><strong>Sudedamosios dalys</strong>: želatina, ryžių miltai, glicinas, antioksidantas citrinų rūgštis (E330), cinko bisglicinatas (25%), emulsiklis riebalų rūgščių magnio druskos, lipnumą reguliuojanti medžiaga silicio dioksidas.<br />
+	<strong>Vartojimas</strong>: suaugusiems po 1 kapsulę 1 kartą per dieną po valgio užsigeriant vandeniu.<br />
 	<strong>Įspėjimas</strong>: jei esate nėščia, žindote kūdikį, sergate arba vartojate vaistus &ndash; dėl maisto papildo vartojimo pasitarkite su gydytoju arba vaistininku. Maisto papildas neturi būti vartojamas kaip maisto pakaitalas. Neviršyti nustatytos rekomenduojamos dozės. Laikyti nuo 0&deg;C iki 25&deg;C, sausoje, vaikams nepasiekiamoje vietoje. Svarbu įvairi ir subalansuota mityba bei sveikas gyvenimo būdas. Partija: žr. ant pakuotės.<br />
 	<strong>Gamintojas</strong>: Swanson Health Products Inc., JAV.<br />
-	<strong>Išskirtinis platintojas Lietuvoje</strong>: UAB &bdquo;Grigiškių vaistinė&ldquo;, P. Lukšio g. 3, Vilnius, Lietuva, Tel. 866 252550, www.citrina.eu<br />
-	&nbsp;&nbsp;</p>]]></description>
+	<strong>Išskirtinis platintojas Lietuvoje</strong>: UAB &bdquo;Grigiškių vaistinė&ldquo;, P. Lukšio g. 3, Vilnius, Lietuva, Tel. 066 252550, www.citrina.eu<br />
+	&nbsp;&nbsp;</p>
+<p>&nbsp;&nbsp;&nbsp;</p>]]></description>
       <price>12.68</price>
-      <price_old>18.95</price_old>
       <delivery_text>1-3 d. d.</delivery_text>
       <images>
         <image><![CDATA[https://www.citrina.eu/images/uploader/ge/gelezies-bisglicinatas-180-kaps-swanson-jav-1.jpg]]></image>
@@ -4002,7 +3987,7 @@
       <images>
         <image><![CDATA[https://www.citrina.eu/images/uploader/ko/kofermentas-q10-100-mg-100-kaps-swanson-jav-1.jpg]]></image>
       </images>
-      <quantity>758</quantity>
+      <quantity>756</quantity>
       <barcode_format>EAN</barcode_format>
       <barcode>0087614025612</barcode>
       <model><![CDATA[SWU561]]></model>
@@ -4231,25 +4216,37 @@
         <category>1735</category>
       </categories>
       <title><![CDATA[SWANSON FOLIO (METILTETRAHIDROFOLINĖ) RŪGŠTIS 680µG 30 VEG. KAPS. (SWANSON, JAV)]]></title>
-      <description><![CDATA[<p><strong>INOZITOLIS N100</strong><br />
+      <description><![CDATA[<p><strong>SWANSON FOLIO (METILTETRAHIDROFOLINĖ) RŪGŠTIS 680&micro;G 30 VEG. KAPS.</strong><br />
 	Maisto papildas<br />
-	100 kapsulių<br />
-	<br />
-	Swanson maisto papildas Inozitolis pagamintas JAV, laikantis aukščiausių kokybės standartų. Ilgametė Swanson gamybos patirtis leidžia užtikrinti, kad visi produktai yra kokybiški, efektyvūs ir veiksmingi.</p>
-<p>Inozitolis tarpininkauja ląstelių signalo perdavimui, reaguodamas į įvairius hormonus, neurotransmiterius ir augimo faktorius, taip pat dalyvauja osmoreguliacijoje. Didžiausia Inozitolio koncentracija yra smegenyse, kur jis atlieka svarbų vaidmenį, nes kiti neurotransmiteriai ir kai kurie steroidiniai hormonai jungiasi prie jų receptorių.</p>
-<p>Swanson Inozitolis pagamintas be pridėtinių cukrų, be glitimo, be laktozės, be sojos, be GMO, be konservantų, be dažiklių, termiškai neapdorotas, be pesticidų.</p>
-<p>Net 100 Inozitolio kapsulių Jums užteks daugiau nei 3 mėn. kursui.</p>
-<p>Swanson Inozitolis Lietuvoje registruotas Notifikuotų maisto papildų sąraše - MP-3081/14</p>
-<p><strong>1 kapsulėje: 650 mg Inozitolio<br />
-	</strong></p>
-<p><strong>Sudedamosios dalys:</strong> inozitolis, ryžių miltai, želatina, emulsiklis riebalų rūgščių magnio druskos.<br />
-	<strong>Vartojimas</strong>: suaugusiems po 1 kapsulę per dieną valgio metu užsigeriant vandeniu.<br />
-	<strong>Įspėjimas</strong>: jei esate nėščia, žindote kūdikį, sergate arba vartojate vaistus &ndash; dėl maisto papildo vartojimo pasitarkite su gydytoju arba vaistininku. Maisto papildas neturi būti vartojamas kaip maisto pakaitalas. Neviršyti nustatytos rekomenduojamos dozės. Laikyti nuo 0&deg;C iki 25&deg;C, sausoje, vaikams nepasiekiamoje vietoje. Svarbu įvairi ir subalansuota mityba bei sveikas gyvenimo būdas.Partija: žr. ant pakuotės.<br />
-	<strong>Gamintojas</strong>: Swanson Health Products Inc., JAV.<br />
-	<strong>Išskirtinis platintojas Lietuvoje:</strong> UAB &bdquo;Grigiškių vaistinė&ldquo;, P. Lukšio g. 3, Vilnius, Lietuva, Tel. 866 252550, www.citrina.eu<br />
+	30 vegetariškų kapsulių<br />
+	Bioaktyvi forma<br />
+	Patentuota Quatrefolic&reg; formulė</p>
+<p>Patentuota Swanson Folio (Metiltetrahidrofolinė) rūgštis pagaminta JAV, laikantis aukščiausių kokybės standartų ir tinka vegetarams. Ilgametė Swanson gamybos patirtis leidžia užtikrinti, kad visi produktai yra kokybiški, efektyvūs ir veiksmingi.</p>
+<p>Folio papildai (Foliatai) gali būti svarbūs, ypatingai jaunoms moterims ar besilaukiančioms motinoms. Tačiau įprasti Folio papildai ne visada gali būti veiksmingi. Tik nedidelė dalis įprastos Folio rūgšties iš tikrųjų įsisavinama organizme. Patentuota Swanson Quatrefolic&reg; formulė - tai moksliškai pažangi redukuoto folio forma, pasižyminti ilgalaikiu stabilumu, dideliu tirpumu ir puikiu biologiniu įsisavinimu.</p>
+<p>Foliatai (Folatas) yra natūraliai maisto produktuose randama vitamino B9 forma. Folio Rūgštis žmogaus organizme nesigamina, todėl jos reikia gauti su maistu arba maisto papildais. Folio Rūgšties natūraliai yra daugelyje maisto produktų, įskaitant tamsiai žalias lapines daržoves, pupeles, žirnius, riešutus ir kai kuriuos vaisius, pavyzdžiui, apelsinus, citrinas, bananus, melionus ir braškes.</p>
+<p><strong>Foliatai padeda:</strong><br />
+	palaikyti motinos audinių augimą nėštumo metu;<br />
+	palaikyti normalią aminorūgščių sintezę;<br />
+	palaikyti normalią kraujodarą;<br />
+	palaikyti homocisteino apykaitą;<br />
+	palaikyti normalią psichologinę funkciją;<br />
+	palaikyti normalią imuninės sistemos veiklą.<br />
+	Taip pat Foliatai atlieka tam tikrą funkciją ląstelių dalijimosi procese ir padeda mažinti pavargimo jausmą ir nuovargį.<br />
+	Swanson maisto papildas yra pagamintas be pridėtinių cukrų, be glitimo, be laktozės, be sojos, be GMO, be konservantų, be dažiklių, be pesticidų ir tinka veganams bei vegetarams.</p>
+<p>Pakuotėje esančių 30 Swanson Folio Rūgšties kapsulių Jums užteks vienam mėnesiui!</p>
+<p>Papildas Lietuvoje registruotas Notifikuotų maisto papildų sąraše - MP-133/24</p>
+<p><strong>1 vegetariškoje kapsulėje:</strong><br />
+	Foliatai 740 &micro;g, kurių sudėtyje yra 680 &micro;g* Metiltetrahidrofolinės rūgšties<br />
+	* - referencinė maistinė vertė 340 proc.</p>
+<p><strong>Sudedamosios dalys: </strong>ryžių miltai, glajinė medžiaga hidroksipropilmetilceliuliozė (vegetarinė kapsulė), emulsiklis riebalų rūgščių magnio druskos (augalinės kilmės), (6S)-5-metiltetrahidrofolinė rūgštis, gliukozamino druska.<br />
+	<strong>Vartojimas</strong>: suaugusiems po 1 kapsulę per dieną užgeriant vandeniu.<br />
+	<strong>Įspėjimas</strong>: jei esate nėščia, žindote kūdikį, sergate arba vartojate vaistus &ndash; dėl maisto papildo vartojimo pasitarkite su gydytoju arba vaistininku. Maisto papildas neturi būti vartojamas kaip maisto pakaitalas. Neviršyti nustatytos rekomenduojamos dozės. Laikyti nuo 0&deg;C iki 25&deg;C, sausoje, vaikams nepasiekiamoje vietoje. Svarbu įvairi ir subalansuota mityba bei sveikas gyvenimo būdas. Partija: žr. ant pakuotės.<br />
+	<strong>Gamintojas</strong>: Swanson Health Products Inc., JAV.</p>
+<p>&nbsp;</p>
+<p>folis<br />
 	&nbsp;&nbsp;</p>]]></description>
       <price>3.95</price>
-      <price_old>13.95</price_old>
+      <price_old>7.95</price_old>
       <delivery_text>1-3 d. d.</delivery_text>
       <images>
         <image><![CDATA[https://www.citrina.eu/images/uploader/sw/swanson-folio-metiltetrahidrofoline-rugstis-680g-30-veg-kaps-swanson-jav-1.jpg]]></image>
@@ -4402,22 +4399,26 @@
         <category>1739</category>
       </categories>
       <title><![CDATA[Augalų Steroliai (Fitosteroliai) 400 mg 60 kaps (Swanson, JAV)]]></title>
-      <description><![CDATA[<p><strong>SAW PALMETTO (GULSČIOJI SERENOJA) 540MG N100</strong><br />
-	Maisto papildas<br />
-	100 kapsulių</p>
-<p>Swanson maisto papildas Saw Palmetto N100 pagamintas JAV, laikantis aukščiausių kokybės standartų. Ilgametė Swanson gamybos patirtis leidžia užtikrinti, kad visi produktai yra kokybiški, efektyvūs ir veiksmingi.</p>
-<p>Saw Palmetto yra natūralus produktas vyrams, pagamintas iš gulsčiosios serenojos vaisių. Liaudies medicinoje manoma, kad Saw Palmetto gali prisidėti prie šlapimo takų ir prostatos negalavimų.</p>
-<p>Swanson Saw Palmetto pagamintas be pridėtinių cukrų, be glitimo, be laktozės, be sojos, be GMO, be konservantų, be dažiklių, termiškai neapdorotas, be pesticidų ir yra 100 proc. natūralus.</p>
-<p>Net 100 Saw Palmetto kapsulių Jums užteks ilgam.</p>
-<p>Swanson Saw Palmetto Lietuvoje registruotas Notifikuotų maisto papildų sąraše MP-3222/14</p>
-<p><strong>2 kapsulėse: 1080mg Gulsčiosios serenojos (Saw Palmetto)<br />
-	</strong></p>
-<p><strong>Sudedamosios dalys</strong>: gulsčiosios serenojos vaisių milteliai (Serenoa repens / Saw Palmetto), želatina, emulsiklis riebalų rūgščių magnio druskos.<br />
-	<strong>Vartojimas</strong>: suaugusiems po viena kapsulę 2 arba 3 kartus per dieną.<br />
+      <description><![CDATA[<h4>
+	AUGALŲ STEROLIAI (FITOSTEROLIAI) 400 MG 60 KAPS</h4>
+<p>Maisto papildas<br />
+	60 minkštų kapsulių<br />
+	Patentuota CardioAid&reg; formulė</p>
+<p>Swanson patentuotas maisto papildas Augalų Steroliai pagamintas JAV, laikantis aukščiausių kokybės standartų. Ilgametė Swanson gamybos patirtis leidžia užtikrinti, kad visi produktai yra kokybiški, efektyvūs ir veiksmingi.</p>
+<p>Swanson patentuota CardioAid&reg; formulė yra aukštos koncentracijos augaliniai steroliai, kuriame yra β-sitosterolio (beta-sitesterolio), kampesterolio, stigmasterolio, brassikasterolio bei β-sitostanolio (beta-sitostanolio). Vienoje kapsulėje yra 400 mg augalinių sterolių esterų, kuriuose ne mažiau kaip 90 proc. yra aktyvios sterolių formos.</p>
+<p>Oficialiai patvirtinta, kad vartojant ne mažiau kaip 0,8 g augalinių sterolių per dieną, augaliniai steroliai padeda palaikyti normalų cholesterolio kiekį kraujyje (ES Komisijos Reglamentas 432/2012)</p>
+<p>Swanson Augalų Steroliai pagaminti be pridėtinių cukrų, be glitimo, be laktozės, be sojos, be GMO, be dažiklių, termiškai neapdorotas, be pesticidų ir yra 100 proc. natūralūs. Tinka vegetarams ir veganams.</p>
+<p>Net 60 Augalų Sterolių minkštų kapsulių Jums užteks 1 mėn. kursui.</p>
+<p>Swanson Augalų Steroliai Lietuvoje registruoti Notifikuotų maisto papildų sąraše - MPNR-388</p>
+<p><strong>2 kapsulėse: 800 mg augalų sterolių</strong></p>
+<p><strong>Sudedamosios dalys:</strong> augaliniai steroliai, želatina, drėgmę išlaikanti medžiaga glicerolis, išgrynintas vanduo.<br />
+	<strong>Vartojimas</strong>: suaugusiems po 1 kapsulę 2 kartus per dieną užsigeriant vandeniu.<br />
 	<strong>Įspėjimas</strong>: jei esate nėščia, žindote kūdikį, sergate arba vartojate vaistus &ndash; dėl maisto papildo vartojimo pasitarkite su gydytoju arba vaistininku. Maisto papildas neturi būti vartojamas kaip maisto pakaitalas. Neviršyti nustatytos rekomenduojamos dozės. Laikyti nuo 0&deg;C iki 25&deg;C, sausoje, vaikams nepasiekiamoje vietoje. Svarbu įvairi ir subalansuota mityba bei sveikas gyvenimo būdas. Partija: žr. ant pakuotės.<br />
 	<strong>Gamintojas</strong>: Swanson Health Products Inc., JAV.<br />
-	<strong>Išskirtinis platintojas Lietuvoje</strong>: UAB &bdquo;Grigiškių vaistinė&ldquo;, P. Lukšio g. 3, Vilnius, Lietuva, Tel. 866 252550, www.citrina.eu<br />
-	&nbsp;&nbsp;</p>]]></description>
+	<strong>Išskirtinis platintojas Lietuvoje</strong>: UAB &bdquo;Grigiškių vaistinė&ldquo;, Lukšio g. 3, Vilnius, Lietuva, Tel. +370 66 252550, www.citrina.eu<br />
+	&nbsp;&nbsp;</p>
+<p><span style="color:#fff;">augaliniai steroliai, fitosteroliai, cholesteron,&nbsp;cholestoff, augalų steroliai<br />
+	&nbsp;&nbsp;</span></p>]]></description>
       <price>8.95</price>
       <price_old>11.95</price_old>
       <delivery_text>1-3 d. d.</delivery_text>
@@ -4525,6 +4526,7 @@
 <p>Swanson maisto papildas Brokolių ekstraktas pagamintas JAV pagal patentuotą BroccoPhane&reg; technologiją laikantis aukščiausių kokybės standartų ir tinka veganams. Ilgametė Swanson gamybos patirtis leidžia užtikrinti, kad visi produktai yra kokybiški, efektyvūs ir veiksmingi.</p>
 <p>Biologiškai aktyvus Swanson Brokolių ekstraktas pagamintas tik iš jaunų brokolių daigų, kad būtų išgautas didžiausias sulforafano kiekis. Daigai auginami be pesticidų, o galutiniame produkte nėra GMO, konservantų, priedų ir dirbtinių dažiklių bei kvapiųjų medžiagų. Brokolių ekstraktas yra 20 kartų labiau koncentruotas nei brokoliai, o atsižvelgiant į sulforafano kiekį, viena porcija (apie 400 mcg) beveik atitinka 0,5 kg virtų brokolių.</p>
 <p>Net 60 veganiškų kapsulių Jums užteks 2 mėn. kursui.</p>
+<p>Swanson Brokolių ekstraktas Lietuvoje registruotas Notifikuotų maisto papildų sąraše MP-2332/26</p>
 <p>1 kapsulėje: 400 mcg Sulforafano iš Brokolių ekstrakto</p>
 <p><strong>Sudedamosios dalys</strong>: ryžių miltai, brokolių ekstraktas, veganiška kapsulė hipromeliozė, emulsiklis riebalų rūgščių magnio druskos.<br />
 	<strong>Vartojimas</strong>: suaugusiems po 1 kapsulę 1 kartą per dieną valgio metu užsigeriant vandeniu.<br />
@@ -4861,7 +4863,7 @@
       <images>
         <image><![CDATA[https://www.citrina.eu/images/uploader/ko/kofermentas-q10-ubichinolis-50-mg-60-kaps-swanson-jav-2-1.jpg]]></image>
       </images>
-      <quantity>97</quantity>
+      <quantity>94</quantity>
       <barcode_format>EAN</barcode_format>
       <barcode>0087614023939</barcode>
       <model><![CDATA[SWU393]]></model>
@@ -4896,7 +4898,7 @@
       <images>
         <image><![CDATA[https://www.citrina.eu/images/uploader/mo/moliugu-seklu-aliejus-1000-mg-100-kaps-swanson-jav-2-1.jpg]]></image>
       </images>
-      <quantity>173</quantity>
+      <quantity>170</quantity>
       <barcode_format>EAN</barcode_format>
       <barcode>0087614013640</barcode>
       <model><![CDATA[SW364]]></model>
@@ -5087,7 +5089,7 @@
       <images>
         <image><![CDATA[https://www.citrina.eu/images/uploader/rh/rhodiola-auksine-saknis-400-mg-100-veg-kaps-swanson-jav-1.jpg]]></image>
       </images>
-      <quantity>100</quantity>
+      <quantity>98</quantity>
       <barcode_format>EAN</barcode_format>
       <barcode>0087614110042</barcode>
       <model><![CDATA[SW1004]]></model>
